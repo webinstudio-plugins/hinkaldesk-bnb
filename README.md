@@ -6,7 +6,9 @@
 ## Live Links
 - **Live App:** https://hinkaldesk-bnb.pages.dev
 - **GitHub Repository:** https://github.com/webinstudio-plugins/hinkaldesk-bnb
-- **Pitch Video (1080p):** *(updated after YouTube publish)*
+- **Pitch Video (1080p):** https://youtu.be/hgALjXxPJ2I
+- **X Announcement:** https://x.com/webinstudio/status/2133145833281593436
+- **HackQuest Project:** https://www.hackquest.io/projects/HinkalDesk-BNB
 
 ---
 
