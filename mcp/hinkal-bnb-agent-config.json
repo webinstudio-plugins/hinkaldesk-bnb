@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hinkal-bnb-private-desk": {
+      "command": "npx",
+      "args": ["-y", "@hinkal/mcp@latest"],
+      "description": "Hinkal Confidential Enclave MCP Server for BNB Chain (chainId 56) private settlement, private_transfer, and private_send"
+    }
+  }
+}
